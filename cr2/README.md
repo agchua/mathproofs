@@ -26,7 +26,7 @@ The comparison values are from Donovan, Grannell and Yazici, Des. Codes Cryptogr
 |---|---|---|---|
 | 4 | **8** | witness PROVEN; minimality COMPUTED by two independent methods | 10 |
 | 5 | 11 | COMPUTED | 11 |
-| 6 | 15 ≤ F(6) ≤ 18 | lower bound COMPUTED | 18 |
+| 6 | 16 ≤ F(6) ≤ 18 | lower bound COMPUTED | 18 |
 | 7 | **19** | PROVEN | 19 (value of a construction) |
 | 8 | 24 ≤ F(8) ≤ 26 | lower bound PROVEN | 26 |
 
@@ -42,10 +42,11 @@ The comparison values are from Donovan, Grannell and Yazici, Des. Codes Cryptogr
   is our own example, three orthogonal blocks of orders 3, 3, 1 (`out/w_n7_K19_blk331.txt`).
 - **F(8) ≥ 24** (`PROOF_N7.md`, Theorem N8): hand proof. A computer cross-check (n = 8, at most 23 cells, with only
   the proof's pivot normalisation) is UNSAT after 281 s, with no certificate.
-- **F(6) ≥ 15**: at most 14 cells is UNSAT in all 49 pieces of a split by maximum line frequency and column
-  profile, each piece with a checked LRAT proof. This depends on the symmetry breaking and the split, whose
-  soundness is written out in `STATUS.md` but not machine-checked. Work in progress: at most 15 cells is UNSAT in
-  48 of the 49 pieces so far.
+- **F(6) ≥ 16**: at most 15 cells is UNSAT in all 49 pieces of a split by maximum line frequency and column
+  profile (6 pieces with checked LRAT proofs, 43 without, because their proofs were too large to keep). The weaker
+  F(6) ≥ 15 (at most 14 cells, the same split) has a checked LRAT proof for every piece. Both depend on the symmetry
+  breaking and the split, whose soundness is written out in `STATUS.md` but not machine-checked. Work in progress:
+  at most 16 cells is UNSAT in 44 of the 49 pieces so far.
 - **F(n) ≥ ⌈n²/3⌉ + 1 for n = 4, ..., 8 and 16, ..., 20** (`PROOF_LB.md`). The proof of Theorem 2.3 of
   arXiv:2602.09908, stated there for n ≥ 21, works for every n ≥ 3. This gives 18, 23, 87, 98, 109, 122, 135 for
   n = 7, 8, 16, ..., 20, so F(17) ∈ {98, 99} and F(19) ∈ {122, 123} with the published constructions. The cases
@@ -69,6 +70,15 @@ Section 9.
 
 ## 3. Identifying codes on three Archimedean tilings (`idcode/`)
 
+- **New upper bound on 4.6.12: a periodic identifying code of density 83/192 ≈ 0.432292**, below the published
+  13/30 ≈ 0.433333 (`RESULT_IDCODE.md`, Theorem D). Its period lattice has index 16, with basis (4,0), (2,4) in the
+  hexagonal basis, so each period has 192 vertices and 83 codewords. Found by SAT; PROVEN by two separately written
+  verifiers: `verify/cr2_i_verify.py`, and `verify/cr2_i_indep4612.py`, written without reading the search code.
+  The second one builds the tiling from 12-gons in exact arithmetic, checks it really is 4.6.12, and compares the
+  closed neighbourhoods of all 13,824 pairs at distance 1 or 2 over 9 periods; dropping or moving any codeword
+  makes it fail. Witness: `out/4612_card_4_2_4.txt`; the same code in exact Cartesian coordinates, readable without
+  our code: `out/4612_card_4_2_4_cartesian.txt`. With the lower bound below, the best density of a periodic
+  identifying code on 4.6.12 lies in [1555/3626, 83/192] ≈ [0.428847, 0.432292].
 - **Lower bounds for periodic identifying codes**: density ≥ 3/7 + 1/3626 on 4.6.12, ≥ 37/108 on 3.4.6.4, and
   ≥ 73/252 on the snub square tiling 3².4.3.4 (`RESULT_IDCODE.md`). The bounds we compared with are [3/7, 13/30],
   [1/3, 11/30] and [2/7, 9/28] (R. Sampaio, arXiv:2610.32192v4). In particular no periodic code of density 3/7
@@ -79,8 +89,9 @@ Section 9.
   definitions. The counting argument that turns the obstructions into density bounds was checked by hand; the
   3.4.6.4 case also has a hand proof. **Open**: the extension from periodic codes to all codes (an averaging
   argument in `RESULT_IDCODE.md` that has not been checked).
-- Searches for periodic codes on 4.6.12 with density below the upper bound 13/30 (COMPUTED, no proofs kept): none
-  for any period lattice of index 11, 12, 19 or 20; indices 16–18 are partly done.
+- Other searches for periodic codes on 4.6.12 (COMPUTED, no proofs kept): nothing below 13/30 for any period
+  lattice of index 11, 12, 19 or 20, nor in 3 of the 4 classes of index 17 and 7 of the 8 classes of index 18.
+  Index 16 is settled at 83/192, because 82 codewords would fall below the lower bound.
 
 ## 4. How to check
 
@@ -94,6 +105,9 @@ cc -O2 -o cr2_m_lratchk mopls/verify/cr2_m_lratchk.c && ./cr2_m_lratchk mopls/cn
 python dcs/verify/cr2_d_lrat.py mopls/cnf/e7_K18y_n7.cnf mopls/cnf/e7_K18y_n7.lrat
 python dcs/verify/cr2_d_verify.py dcs/out
 lean dcs/lean/cr2_d_witness.lean
+python idcode/verify/cr2_i_verify.py idcode/out/4612_card_4_2_4.txt
+python idcode/verify/cr2_i_indep4612.py idcode/out/4612_card_4_2_4_cartesian.txt --cartesian-in
+python idcode/verify/cr2_i_indep4612.py idcode/out/4612_card_4_2_4.txt --out my_cartesian.txt
 python idcode/verify/cr2_i_lrat.py idcode/cnf/patch_4612_dc_R20.cnf idcode/cnf/patch_4612_dc_R20.lrat
 python idcode/verify/cr2_i_cnfcheck.py dc idcode/cnf/patch_4612_dc_R20.cnf idcode/cnf/patch_4612_dc_R20.vertices.txt
 ```

@@ -169,3 +169,15 @@ heavy_batch.ps1 (HEAVY launcher, tested with -DryRun only).
 - The soundness check is local and exhaustive per clause; the LRAT checker is small (RUP only). No Lean.
 - "Tight" for 4.6.12 refers to the paper's rules R1, R2; other discharging rules could still be tight.
 - The bound numbers in "DERIVED" above are my arithmetic only.
+
+## 8. Independent check of the 83/192 code (2026-11-27, verification agent; COMPUTED)
+- out\4612_card_4_2_4.txt (L = <(4,0),(2,4)>, index 16): VALID by verify\cr2_i_indep4612.py (stdlib only; of
+  cr2_i_verify.py only the header and make_p6m were read, for the witness convention; nothing from src\).
+  Own tiling: regular unit 12-gons on the triangular lattice of spacing 3+sqrt3, exact Q(sqrt3) arithmetic,
+  edges = pairs at the minimum distance 1, degree 3 / angles 90,120,150 / traced faces 4,6,12 at every inner
+  vertex. 83 cw points are vertices in distinct orbits; half-open parallelogram (2 origins): 192 vertices, 83
+  codewords; ID conditions on 1728 vertices (9 domains, margin 17 edges), 13824 pairs at distance 1-2: all hold.
+- Negative controls: --drop 1 INVALID (82/192, 9 empty + 54 equal); --move 1 INVALID (36 equal pairs);
+  --scan-drops: 83/83 single-orbit drops INVALID (code minimal under L).
+- Self-describing witness out\4612_card_4_2_4_cartesian.txt (exact + 12-digit decimals, edge 1); the whole
+  check rerun from that file alone (--cartesian-in): VALID. The literature value 13/30 was not re-checked here.

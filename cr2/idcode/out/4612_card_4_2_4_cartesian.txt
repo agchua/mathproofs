@@ -1,0 +1,139 @@
+# 4612_card_4_2_4_cartesian.txt -- Cartesian form of the identifying-code witness 4612_card_4_2_4.txt (cr2 idcode track).
+# Written on 2026-11-27 18:44 by verify\cr2_i_indep4612.py, an independent checker; its verdict on the source: VALID.
+#
+# CLAIM
+#   C (defined below) is an identifying code of the 4.6.12 tiling T (truncated trihexagonal tiling): for
+#   every vertex v, N[v] cap C is nonempty, and N[u] cap C != N[v] cap C for all vertices u != v, where N[.]
+#   is the closed neighbourhood.  C is periodic under the lattice L; the fundamental domain D below holds
+#   192 vertices and 83 codewords, so the density of C is 83/192 = 0.432291666667.
+#
+# CONVENTIONS
+#   Numbers are exact, written a+b*sqrt(3) with rational a and b; the decimals (12 digits) are rounded.
+#   Edge length 1.  T is built from regular 12-gons of side 1: their centres are the points m*A1 + n*A2
+#   (m, n integers) and their vertices are centre + w_k (k = 0..11), where w_0 = (1+sqrt(3)/2, 1/2) and w_k
+#   is w_0 turned counter-clockwise by 30*k degrees (|w_k|^2 = 2+sqrt(3)).  Every vertex of T lies on exactly
+#   one 12-gon, so V(T) = { m*A1 + n*A2 + w_k }.  Two vertices are adjacent iff their distance is 1, the
+#   smallest distance between vertices; every vertex then has degree 3 and lies on one square, one regular
+#   hexagon and one regular 12-gon (corner angles 90, 120, 150 degrees).
+#   L = Z*B1 + Z*B2 with B1 = 4*A1 + 0*A2 and B2 = 2*A1 + 4*A2 (index 16 in the lattice Z*A1 + Z*A2).
+#   D = { s*B1 + t*B2 : 0 <= s < 1, 0 <= t < 1 }, a half-open fundamental parallelogram of L; it contains
+#   16*12 = 192 vertices of T.
+#   C = { c + i*B1 + j*B2 : c one of the 83 codewords listed below, i and j integers }; the list is C cap D.
+#   Codeword lines: id, exact x, exact y, decimal x, decimal y, then m n k with c = m*A1 + n*A2 + w_k, then
+#   the line number of the cw entry of the source witness that lies in the same orbit of L.
+#   Source convention: the 'natural coordinates' of 4612_card_4_2_4.txt (unit triangular lattice, edge length
+#   (3-sqrt(3))/6) multiplied by 3+sqrt(3) give the coordinates used here.
+#
+# HOW TO CHECK WITHOUT OUR CODE
+#   Build V(T) on a window of 12-gons containing D with a margin of a few edges, join the pairs at distance 1,
+#   mark C by translating the listed codewords by L, and for every vertex v of D check that N[v] cap C is
+#   nonempty and differs from N[u] cap C for every u at graph distance 1 or 2 (closed neighbourhoods of
+#   vertices at distance >= 3 are disjoint, so no other pair needs a comparison).
+#
+graph 4.6.12
+edge_length 1
+density 83/192
+vertices_per_domain 192
+codewords_per_domain 83
+# vector name x_exact y_exact x_decimal y_decimal
+vector A1 3+1*sqrt(3) 0+0*sqrt(3) 4.732050807569 0.000000000000
+vector A2 3/2+1/2*sqrt(3) 3/2+3/2*sqrt(3) 2.366025403784 4.098076211353
+vector B1 12+4*sqrt(3) 0+0*sqrt(3) 18.928203230276 0.000000000000
+vector B2 12+4*sqrt(3) 6+6*sqrt(3) 18.928203230276 16.392304845413
+# w k x_exact y_exact x_decimal y_decimal
+w 0 1+1/2*sqrt(3) 1/2+0*sqrt(3) 1.866025403784 0.500000000000
+w 1 1/2+1/2*sqrt(3) 1/2+1/2*sqrt(3) 1.366025403784 1.366025403784
+w 2 1/2+0*sqrt(3) 1+1/2*sqrt(3) 0.500000000000 1.866025403784
+w 3 -1/2+0*sqrt(3) 1+1/2*sqrt(3) -0.500000000000 1.866025403784
+w 4 -1/2-1/2*sqrt(3) 1/2+1/2*sqrt(3) -1.366025403784 1.366025403784
+w 5 -1-1/2*sqrt(3) 1/2+0*sqrt(3) -1.866025403784 0.500000000000
+w 6 -1-1/2*sqrt(3) -1/2+0*sqrt(3) -1.866025403784 -0.500000000000
+w 7 -1/2-1/2*sqrt(3) -1/2-1/2*sqrt(3) -1.366025403784 -1.366025403784
+w 8 -1/2+0*sqrt(3) -1-1/2*sqrt(3) -0.500000000000 -1.866025403784
+w 9 1/2+0*sqrt(3) -1-1/2*sqrt(3) 0.500000000000 -1.866025403784
+w 10 1/2+1/2*sqrt(3) -1/2-1/2*sqrt(3) 1.366025403784 -1.366025403784
+w 11 1+1/2*sqrt(3) -1/2+0*sqrt(3) 1.866025403784 -0.500000000000
+# codeword id x_exact y_exact x_decimal y_decimal m n k source_line
+codeword 1 1+1/2*sqrt(3) 1/2+0*sqrt(3) 1.866025403784 0.500000000000 0 0 0 5
+codeword 2 23/2+7/2*sqrt(3) 1/2+1/2*sqrt(3) 17.562177826491 1.366025403784 4 0 4 6
+codeword 3 25/2+9/2*sqrt(3) 1/2+1/2*sqrt(3) 20.294228634060 1.366025403784 4 0 1 7
+codeword 4 25/2+4*sqrt(3) 5+11/2*sqrt(3) 19.428203230276 14.526279441629 2 4 9 8
+codeword 5 23/2+4*sqrt(3) 5+11/2*sqrt(3) 18.428203230276 14.526279441629 2 4 8 9
+codeword 6 11+7/2*sqrt(3) 1/2+0*sqrt(3) 17.062177826491 0.500000000000 4 0 5 10
+codeword 7 4+3/2*sqrt(3) 1/2+0*sqrt(3) 6.598076211353 0.500000000000 1 0 0 11
+codeword 8 7/2+1*sqrt(3) 1+1/2*sqrt(3) 5.232050807569 1.866025403784 1 0 2 12
+codeword 9 5/2+1/2*sqrt(3) 1/2+1/2*sqrt(3) 3.366025403784 1.366025403784 1 0 4 13
+codeword 10 29/2+9/2*sqrt(3) 11/2+11/2*sqrt(3) 22.294228634060 15.026279441629 3 4 7 14
+codeword 11 7+5/2*sqrt(3) 1/2+0*sqrt(3) 11.330127018922 0.500000000000 2 0 0 15
+codeword 12 11/2+3/2*sqrt(3) 1/2+1/2*sqrt(3) 8.098076211353 1.366025403784 2 0 4 16
+codeword 13 13/2+5/2*sqrt(3) 1/2+1/2*sqrt(3) 10.830127018922 1.366025403784 2 0 1 17
+codeword 14 5+3/2*sqrt(3) 1/2+0*sqrt(3) 7.598076211353 0.500000000000 2 0 5 18
+codeword 15 10+7/2*sqrt(3) 1/2+0*sqrt(3) 16.062177826491 0.500000000000 3 0 0 19
+codeword 16 43/2+7*sqrt(3) 5+11/2*sqrt(3) 33.624355652982 14.526279441629 5 4 9 20
+codeword 17 17/2+3*sqrt(3) 1+1/2*sqrt(3) 13.696152422707 1.866025403784 3 0 3 21
+codeword 18 43/2+15/2*sqrt(3) 11/2+11/2*sqrt(3) 34.490381056767 15.026279441629 5 4 10 22
+codeword 19 41/2+7*sqrt(3) 5+11/2*sqrt(3) 32.624355652982 14.526279441629 5 4 8 23
+codeword 20 8+5/2*sqrt(3) 1/2+0*sqrt(3) 12.330127018922 0.500000000000 3 0 5 24
+codeword 21 29/2+5*sqrt(3) 2+3/2*sqrt(3) 23.160254037844 4.598076211353 4 1 0 25
+codeword 22 5/2+1*sqrt(3) 1+3/2*sqrt(3) 4.232050807569 3.598076211353 0 1 11 26
+codeword 23 13+9/2*sqrt(3) 5/2+2*sqrt(3) 20.794228634060 5.964101615138 4 1 3 27
+codeword 24 13+9/2*sqrt(3) 1/2+1*sqrt(3) 20.794228634060 2.232050807569 4 1 8 28
+codeword 25 25/2+4*sqrt(3) 2+3/2*sqrt(3) 19.428203230276 4.598076211353 4 1 5 29
+codeword 26 5+3/2*sqrt(3) 5/2+2*sqrt(3) 7.598076211353 5.964101615138 1 1 2 30
+codeword 27 11/2+2*sqrt(3) 1+3/2*sqrt(3) 8.964101615138 3.598076211353 1 1 11 31
+codeword 28 4+3/2*sqrt(3) 1/2+1*sqrt(3) 6.598076211353 2.232050807569 1 1 8 32
+codeword 29 31/2+5*sqrt(3) 2+3/2*sqrt(3) 24.160254037844 4.598076211353 5 1 5 33
+codeword 30 17/2+3*sqrt(3) 2+3/2*sqrt(3) 13.696152422707 4.598076211353 2 1 0 34
+codeword 31 8+3*sqrt(3) 2+2*sqrt(3) 13.196152422707 5.464101615138 2 1 1 35
+codeword 32 8+5/2*sqrt(3) 1/2+1*sqrt(3) 12.330127018922 2.232050807569 2 1 9 36
+codeword 33 13/2+2*sqrt(3) 1+3/2*sqrt(3) 9.964101615138 3.598076211353 2 1 6 37
+codeword 34 13/2+2*sqrt(3) 2+3/2*sqrt(3) 9.964101615138 4.598076211353 2 1 5 38
+codeword 35 23/2+4*sqrt(3) 2+3/2*sqrt(3) 18.428203230276 4.598076211353 3 1 0 39
+codeword 36 11+4*sqrt(3) 2+2*sqrt(3) 17.928203230276 5.464101615138 3 1 1 40
+codeword 37 11+7/2*sqrt(3) 1/2+1*sqrt(3) 17.062177826491 2.232050807569 3 1 9 41
+codeword 38 10+3*sqrt(3) 1+1*sqrt(3) 15.196152422707 2.732050807569 3 1 7 42
+codeword 39 19/2+3*sqrt(3) 2+3/2*sqrt(3) 14.696152422707 4.598076211353 3 1 5 43
+codeword 40 31/2+5*sqrt(3) 4+7/2*sqrt(3) 24.160254037844 10.062177826491 4 2 2 44
+codeword 41 16+11/2*sqrt(3) 5/2+3*sqrt(3) 25.526279441629 7.696152422707 4 2 11 45
+codeword 42 14+9/2*sqrt(3) 5/2+3*sqrt(3) 21.794228634060 7.696152422707 4 2 6 46
+codeword 43 29/2+5*sqrt(3) 4+7/2*sqrt(3) 23.160254037844 10.062177826491 4 2 3 47
+codeword 44 29/2+9/2*sqrt(3) 5/2+5/2*sqrt(3) 22.294228634060 6.830127018922 4 2 7 48
+codeword 45 31/2+11/2*sqrt(3) 5/2+5/2*sqrt(3) 25.026279441629 6.830127018922 4 2 10 49
+codeword 46 7+5/2*sqrt(3) 7/2+3*sqrt(3) 11.330127018922 8.696152422707 1 2 0 50
+codeword 47 7+5/2*sqrt(3) 5/2+3*sqrt(3) 11.330127018922 7.696152422707 1 2 11 51
+codeword 48 17+11/2*sqrt(3) 5/2+3*sqrt(3) 26.526279441629 7.696152422707 5 2 6 52
+codeword 49 35/2+6*sqrt(3) 4+7/2*sqrt(3) 27.892304845413 10.062177826491 5 2 3 53
+codeword 50 13/2+5/2*sqrt(3) 5/2+5/2*sqrt(3) 10.830127018922 6.830127018922 1 2 10 54
+codeword 51 11/2+2*sqrt(3) 2+5/2*sqrt(3) 8.964101615138 6.330127018922 1 2 8 55
+codeword 52 10+7/2*sqrt(3) 5/2+3*sqrt(3) 16.062177826491 7.696152422707 2 2 11 56
+codeword 53 19/2+7/2*sqrt(3) 5/2+5/2*sqrt(3) 15.562177826491 6.830127018922 2 2 10 57
+codeword 54 17/2+3*sqrt(3) 2+5/2*sqrt(3) 13.696152422707 6.330127018922 2 2 8 58
+codeword 55 25/2+4*sqrt(3) 4+7/2*sqrt(3) 19.428203230276 10.062177826491 3 2 2 59
+codeword 56 13+9/2*sqrt(3) 5/2+3*sqrt(3) 20.794228634060 7.696152422707 3 2 11 60
+codeword 57 11+7/2*sqrt(3) 5/2+3*sqrt(3) 17.062177826491 7.696152422707 3 2 6 61
+codeword 58 23/2+4*sqrt(3) 4+7/2*sqrt(3) 18.428203230276 10.062177826491 3 2 3 62
+codeword 59 23/2+4*sqrt(3) 2+5/2*sqrt(3) 18.428203230276 6.330127018922 3 2 8 63
+codeword 60 17+11/2*sqrt(3) 11/2+5*sqrt(3) 26.526279441629 14.160254037844 4 3 2 64
+codeword 61 16+5*sqrt(3) 5+5*sqrt(3) 24.660254037844 13.660254037844 4 3 4 65
+codeword 62 17+6*sqrt(3) 5+5*sqrt(3) 27.392304845413 13.660254037844 4 3 1 66
+codeword 63 17+11/2*sqrt(3) 7/2+4*sqrt(3) 26.526279441629 10.428203230276 4 3 9 67
+codeword 64 31/2+5*sqrt(3) 4+9/2*sqrt(3) 24.160254037844 11.794228634060 4 3 6 68
+codeword 65 16+11/2*sqrt(3) 11/2+5*sqrt(3) 25.526279441629 14.160254037844 4 3 3 69
+codeword 66 17+6*sqrt(3) 4+4*sqrt(3) 27.392304845413 10.928203230276 4 3 10 70
+codeword 67 19+6*sqrt(3) 5+5*sqrt(3) 29.392304845413 13.660254037844 5 3 4 71
+codeword 68 20+7*sqrt(3) 5+5*sqrt(3) 32.124355652982 13.660254037844 5 3 1 72
+codeword 69 8+5/2*sqrt(3) 7/2+4*sqrt(3) 12.330127018922 10.428203230276 1 3 9 73
+codeword 70 19+13/2*sqrt(3) 11/2+5*sqrt(3) 30.258330249198 14.160254037844 5 3 3 74
+codeword 71 8+3*sqrt(3) 4+4*sqrt(3) 13.196152422707 10.928203230276 1 3 10 75
+codeword 72 19+13/2*sqrt(3) 7/2+4*sqrt(3) 30.258330249198 10.428203230276 5 3 8 76
+codeword 73 37/2+6*sqrt(3) 5+9/2*sqrt(3) 28.892304845413 12.794228634060 5 3 5 77
+codeword 74 11+4*sqrt(3) 5+5*sqrt(3) 17.928203230276 13.660254037844 2 3 1 78
+codeword 75 19/2+3*sqrt(3) 4+9/2*sqrt(3) 14.696152422707 11.794228634060 2 3 6 79
+codeword 76 10+3*sqrt(3) 4+4*sqrt(3) 15.196152422707 10.928203230276 2 3 7 80
+codeword 77 11+4*sqrt(3) 4+4*sqrt(3) 17.928203230276 10.928203230276 2 3 10 81
+codeword 78 10+7/2*sqrt(3) 7/2+4*sqrt(3) 16.062177826491 10.428203230276 2 3 8 82
+codeword 79 14+9/2*sqrt(3) 11/2+5*sqrt(3) 21.794228634060 14.160254037844 3 3 2 83
+codeword 80 14+5*sqrt(3) 5+5*sqrt(3) 22.660254037844 13.660254037844 3 3 1 84
+codeword 81 13+4*sqrt(3) 4+4*sqrt(3) 19.928203230276 10.928203230276 3 3 7 85
+codeword 82 14+5*sqrt(3) 4+4*sqrt(3) 22.660254037844 10.928203230276 3 3 10 86
+codeword 83 25/2+4*sqrt(3) 5+9/2*sqrt(3) 19.428203230276 12.794228634060 3 3 5 87
