@@ -1,0 +1,14 @@
+# covering scheme over Z_10, 11 rows, 5 columns (clique route, cr2_d_dca.c)
+# columns: 0 = zero, 1 = c1, 2.. = a 3-clique of Gamma_10 (vertex indices 1 15637 17924)
+10 11 5
+0 0 0 0 0
+0 0 1 5 6
+0 1 0 8 5
+0 2 4 4 0
+0 3 7 9 8
+0 4 9 5 3
+0 5 8 3 7
+0 6 3 6 1
+0 7 2 1 4
+0 8 6 7 9
+0 9 5 2 2

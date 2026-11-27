@@ -1,0 +1,11 @@
+# covering scheme over Z_8, 9 rows, 5 columns (SAT route, cr2_d_cnf.py + CaDiCaL)
+8 9 5
+0 0 0 0 0
+0 0 4 4 5
+0 1 6 7 4
+0 2 5 3 1
+0 3 2 5 7
+0 4 3 7 2
+0 5 3 2 6
+0 6 7 1 0
+0 7 1 6 3

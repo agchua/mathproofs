@@ -1,0 +1,6 @@
+# covering scheme over Z_3, 4 rows, 4 columns (SAT route, cr2_d_cnf.py + CaDiCaL)
+3 4 4
+0 0 0 0
+0 1 2 2
+0 2 2 1
+0 2 1 2

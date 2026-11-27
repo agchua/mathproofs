@@ -1,0 +1,2 @@
+# centres S whose tightness the LRAT core uses (variable numbers of the patch CNF)
+1 2 4 5 8 9 11 13

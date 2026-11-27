@@ -1,0 +1,2 @@
+# 12 tightness centres (variable numbers), minimal under single deletions; distance from the patch centre: [0, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 4]
+1 4 5 6 10 14 15 17 32 42 51 52
