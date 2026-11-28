@@ -32,17 +32,17 @@ out\cr2_d_q8_N9_k5_sat_s1.txt (SAT route, cr2_d_cnf.py mode 1 + CaDiCaL)  SHA256
     0 0 0 0 0 / 0 0 4 4 5 / 0 1 6 7 4 / 0 2 5 3 1 / 0 3 2 5 7 / 0 4 3 7 2 / 0 5 3 2 6 / 0 6 7 1 0 / 0 7 1 6 3
 (The coordinator also checked the first one by hand: all 10 pairs cover Z_8.)
 
-## Verifier commands and outputs (all from C:\Users\User\mamser\cr2, state LIGHT)
+## Verifier commands and outputs (all from cr2, state LIGHT)
 Python (the brief's verify_scheme, verify\cr2_d_verify.py):
-    powershell -NoProfile -ExecutionPolicy Bypass -File tools\light_run.ps1 -Py C:\Users\User\mamser\cr2\dcs\verify\cr2_d_verify.py -ArgLine "C:\Users\User\mamser\cr2\dcs\out C:\Users\User\mamser\cr2\dcs\out\odd C:\Users\User\mamser\cr2\dcs\out\partial"
+    powershell -NoProfile -ExecutionPolicy Bypass -File tools\light_run.ps1 -Py cr2\dcs\verify\cr2_d_verify.py -ArgLine "cr2\dcs\out cr2\dcs\out\odd cr2\dcs\out\partial"
     -> PASS ...\out\cr2_d_q8_N9_k5.txt q=8 N=9 k=5 / PASS ...\out\cr2_d_q8_N9_k5_sat_s1.txt q=8 N=9 k=5 / verified 35 files, 0 failed
 C (separate reader and definition check in bin\cr2_d_dca.exe, mode check):
-    powershell -NoProfile -ExecutionPolicy Bypass -File tools\light_run.ps1 -Exe C:\Users\User\mamser\cr2\dcs\bin\cr2_d_dca.exe -ArgLine "check C:\Users\User\mamser\cr2\dcs\out\cr2_d_q8_N9_k5.txt C:\Users\User\mamser\cr2\dcs\out\cr2_d_q8_N9_k5_sat_s1.txt"
+    powershell -NoProfile -ExecutionPolicy Bypass -File tools\light_run.ps1 -Exe cr2\dcs\bin\cr2_d_dca.exe -ArgLine "check cr2\dcs\out\cr2_d_q8_N9_k5.txt cr2\dcs\out\cr2_d_q8_N9_k5_sat_s1.txt"
     -> PASS ...\cr2_d_q8_N9_k5.txt (q=8 N=9 k=5) / PASS ...\cr2_d_q8_N9_k5_sat_s1.txt (q=8 N=9 k=5)   (logs\final_checks.log)
 Lean 4 core, kernel-checked `decide` (lean\cr2_d_witness.lean, SHA256 A12BECA5CE0CC1723C71D452DEF682F2613096362E9F31DC0925DC791E4B3851;
 the file embeds copies of both arrays as A8a, A8b; theorems a8a_ok, a8b_ok : isScheme 8 9 5 _ = true, and
 a8bad_fails for a one-entry corruption):
-    powershell -NoProfile -ExecutionPolicy Bypass -File tools\lean_check.ps1 C:\Users\User\mamser\cr2\dcs\lean\cr2_d_witness.lean
+    powershell -NoProfile -ExecutionPolicy Bypass -File tools\lean_check.ps1 cr2\dcs\lean\cr2_d_witness.lean
     -> [true, true, true, true, true, true, false]   lean_check: exit=0   (no errors; logs\lean_witness.log)
 
 ## How it was found (context, not needed for the proof)

@@ -19,7 +19,7 @@ import itertools, subprocess, time, os
 from fractions import Fraction
 from cr2_i_graph import *
 
-CADICAL = r"C:\Users\User\mamser\cr2\tools\cr2_cadical.exe"
+CADICAL = r"cadical"  # a CaDiCaL 3.0.1 binary on PATH (published copy; the working copy names a local path)
 
 class CNF:
     def __init__(self, nv=0):
