@@ -7,7 +7,7 @@
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
 # Number of problems: 123
-# Updated 2026-11-28 05:33 UTC
+# Updated 2026-11-28 05:43 UTC
 oeis-a006172 in progress
 oeis-a020746 proof submitted
 oeis-a021004 statement submitted
@@ -50,7 +50,7 @@ oeis-a121285 proof submitted
 oeis-a121725 in progress
 oeis-a125421 in progress
 oeis-a126114 proof submitted
-oeis-a126397 statement submitted
+oeis-a126397 proof submitted
 oeis-a126478 in progress
 oeis-a133602 in progress
 oeis-a137225 proof submitted
@@ -87,25 +87,25 @@ oeis-a222955 statement submitted
 oeis-a239024 in progress
 oeis-a239907 in progress
 oeis-a240558 in progress
-oeis-a243927 in progress
+oeis-a243927 statement submitted
 oeis-a247727 proof submitted
 oeis-a255162 in progress
 oeis-a265942 statement submitted
-oeis-a274002 statement queued
+oeis-a274002 proof submitted
 oeis-a277030 in progress
-oeis-a278613 statement queued
+oeis-a278613 statement submitted
 oeis-a288932 in progress
 oeis-a289004 in progress
 oeis-a302689 statement submitted
 oeis-a306562 in progress
-oeis-a308222 statement queued
+oeis-a308222 proof submitted
 oeis-a308707 in progress
 oeis-a322327 in progress
 oeis-a337484 proof submitted
 oeis-a337945 in progress
 oeis-a347684 in progress
 oeis-a348618 in progress
-oeis-a350532 in progress
+oeis-a350532 statement submitted
 oeis-a350878 proof submitted
 oeis-a356360 proof submitted
 oeis-a360068 proof submitted
