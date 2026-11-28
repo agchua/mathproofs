@@ -6,8 +6,8 @@
 # Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
-# Number of problems: 407
-# Updated 2026-11-28 13:25 UTC
+# Number of problems: 415
+# Updated 2026-11-28 13:35 UTC
 oeis-a003067 proof submitted
 oeis-a004735 proof submitted
 oeis-a005555 proof submitted
@@ -29,7 +29,7 @@ oeis-a027984 proof submitted
 oeis-a028359 proof submitted
 oeis-a034267 in progress
 oeis-a034863 in progress
-oeis-a036837 in progress
+oeis-a036837 statement submitted
 oeis-a036987 in progress
 oeis-a045626 proof submitted
 oeis-a049638 proof submitted
@@ -62,7 +62,7 @@ oeis-a082381 proof submitted
 oeis-a084261 in progress
 oeis-a085096 proof submitted
 oeis-a085614 proof submitted
-oeis-a085640 in progress
+oeis-a085640 statement submitted
 oeis-a086522 proof submitted
 oeis-a086523 proof submitted
 oeis-a088734 in progress
@@ -97,7 +97,7 @@ oeis-a112730 in progress
 oeis-a114646 proof submitted
 oeis-a114976 in progress
 oeis-a115770 statement submitted
-oeis-a115801 statement queued
+oeis-a115801 statement submitted
 oeis-a116637 proof submitted
 oeis-a117119 proof submitted
 oeis-a117549 proof submitted
@@ -162,6 +162,7 @@ oeis-a165433 proof submitted
 oeis-a167481 statement submitted
 oeis-a172499 proof submitted
 oeis-a172505 proof submitted
+oeis-a172507 in progress
 oeis-a173524 proof submitted
 oeis-a173526 proof submitted
 oeis-a173528 proof submitted
@@ -187,13 +188,14 @@ oeis-a192748 proof submitted
 oeis-a192984 proof submitted
 oeis-a193282 in progress
 oeis-a193351 proof submitted
-oeis-a193654 statement submitted
-oeis-a193655 statement submitted
+oeis-a193654 proof submitted
+oeis-a193655 proof submitted
 oeis-a197702 proof submitted
 oeis-a199126 proof submitted
 oeis-a200039 proof submitted
 oeis-a200249 in progress
 oeis-a201686 in progress
+oeis-a202194 statement submitted
 oeis-a203518 in progress
 oeis-a203521 proof submitted
 oeis-a203530 proof submitted
@@ -202,8 +204,10 @@ oeis-a205342 proof submitted
 oeis-a207262 in progress
 oeis-a209998 in progress
 oeis-a210374 proof submitted
+oeis-a210645 statement submitted
 oeis-a211440 proof submitted
-oeis-a211479 statement submitted
+oeis-a211476 statement submitted
+oeis-a211479 proof submitted
 oeis-a211481 in progress
 oeis-a211482 in progress
 oeis-a211516 proof submitted
@@ -221,9 +225,11 @@ oeis-a221650 proof submitted
 oeis-a222955 proof submitted
 oeis-a227433 in progress
 oeis-a227776 proof submitted
-oeis-a228541 in progress
+oeis-a228541 statement submitted
 oeis-a231548 proof submitted
 oeis-a232540 proof submitted
+oeis-a233083 statement submitted
+oeis-a233099 statement submitted
 oeis-a234285 proof submitted
 oeis-a234779 proof submitted
 oeis-a235088 proof submitted
@@ -294,6 +300,7 @@ oeis-a271217 proof submitted
 oeis-a274000 proof submitted
 oeis-a274002 proof submitted
 oeis-a274039 proof submitted
+oeis-a274719 statement submitted
 oeis-a277030 in progress
 oeis-a278613 proof submitted
 oeis-a278614 proof submitted
@@ -301,7 +308,7 @@ oeis-a278616 proof submitted
 oeis-a278720 proof submitted
 oeis-a279915 proof submitted
 oeis-a280739 proof submitted
-oeis-a281387 statement submitted
+oeis-a281387 proof submitted
 oeis-a281882 in progress
 oeis-a286059 proof submitted
 oeis-a287382 statement submitted
@@ -332,7 +339,7 @@ oeis-a298112 proof submitted
 oeis-a298113 proof submitted
 oeis-a302333 proof submitted
 oeis-a302689 proof submitted
-oeis-a305499 statement submitted
+oeis-a305499 proof submitted
 oeis-a306467 proof submitted
 oeis-a306562 in progress
 oeis-a306825 proof submitted
@@ -409,6 +416,7 @@ oeis-a394578 proof submitted
 oeis-a394621 proof submitted
 oeis-a394666 proof submitted
 oeis-a397048 proof submitted
+oeis-a397606 statement submitted
 oeis-a400195 proof submitted
 oeis-a400216 proof submitted
 oeis-a400217 proof submitted
