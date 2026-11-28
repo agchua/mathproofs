@@ -46,7 +46,7 @@ The comparison values are from Donovan, Grannell and Yazici, Des. Codes Cryptogr
   profile (6 pieces with checked LRAT proofs, 43 without, because their proofs were too large to keep). The weaker
   F(6) ≥ 15 (at most 14 cells, the same split) has a checked LRAT proof for every piece. Both depend on the symmetry
   breaking and the split, whose soundness is written out in `STATUS.md` but not machine-checked. Work in progress:
-  at most 16 cells is UNSAT in 44 of the 49 pieces so far.
+  at most 16 cells is UNSAT in 45 of the 49 pieces so far.
 - **F(n) ≥ ⌈n²/3⌉ + 1 for n = 4, ..., 8 and 16, ..., 20** (`PROOF_LB.md`). The proof of Theorem 2.3 of
   arXiv:2602.09908, stated there for n ≥ 21, works for every n ≥ 3. This gives 18, 23, 87, 98, 109, 122, 135 for
   n = 7, 8, 16, ..., 20, so F(17) ∈ {98, 99} and F(19) ∈ {122, 123} with the published constructions. The cases
@@ -89,9 +89,11 @@ Section 9.
   definitions. The counting argument that turns the obstructions into density bounds was checked by hand; the
   3.4.6.4 case also has a hand proof. **Open**: the extension from periodic codes to all codes (an averaging
   argument in `RESULT_IDCODE.md` that has not been checked).
-- Other searches for periodic codes on 4.6.12 (COMPUTED, no proofs kept): nothing below 13/30 for any period
-  lattice of index 11, 12, 19 or 20, nor in 3 of the 4 classes of index 17 and 7 of the 8 classes of index 18.
-  Index 16 is settled at 83/192, because 82 codewords would fall below the lower bound.
+- **83/192 is the least density among periodic identifying codes on 4.6.12 whose period lattice has index ≤ 20**
+  (COMPUTED; the UNSAT runs keep no proofs). For indices 6, 11, 12, 13, 17, 18, 19 and 20, every class of period
+  lattices is UNSAT at the largest size below 13/30. Indices 1–5, 8–10 and 15 allow no size strictly between 3/7 and
+  13/30, and at indices 7 and 14 the only candidate size gives density exactly 3/7, which the lower bound excludes. At index 16,
+  82 codewords would fall below the lower bound. Larger indices (22–24) are being searched.
 
 ## 4. How to check
 

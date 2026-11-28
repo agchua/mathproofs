@@ -9,7 +9,7 @@ A (4.6.12). Every periodic identifying code has density >= 3/7 + 1/3626 = 1555/3
 B (3.4.6.4). Every periodic identifying code has density >= 37/108 (~0.342593).
 C (3^2.4.3.4). Every periodic identifying code has density >= 73/252 (~0.289683).
 
-## Theorem D (upper bound on 4.6.12; added 2026-11-27 18:50 by the main session). PROVEN
+## Theorem D (upper bound on 4.6.12; added 2026-11-27 18:45 by the main session). PROVEN
 There is a periodic identifying code of the 4.6.12 tiling of density **83/192 (~0.432292) < 13/30** (~0.433333;
 13/30 - 83/192 = 1/960). Period lattice of index 16 with basis (4,0), (2,4) in the hexagonal basis, so 192 vertices
 and 83 codewords per period. Found by SAT in the 17:26 compute turn (src\cr2_i_run.py, `cardx 4.6.12 16 83 4,2,4`,
@@ -23,6 +23,11 @@ Cartesian coordinates: `out\4612_card_4_2_4_cartesian.txt` (SHA256 F7F07ECF229F5
 DEB9C68C20FF8), which the checker also accepts on its own (--cartesian-in).
 With Theorem A, the best density of a periodic identifying code on 4.6.12 lies in [1555/3626, 83/192]. At index 16,
 83 codewords is optimal, since 82/192 < 1555/3626. A periodic code is a code, so 83/192 also bounds all codes.
+COMPUTED (2026-11-27 fifth turn, UNSAT runs without proofs): 83/192 is the least density of a periodic identifying
+code whose period lattice has index <= 20. Indices 6, 11, 12, 13, 17, 18, 19, 20: every D6-class of lattices is
+UNSAT at the largest size below 13/30; indices 1-5, 8-10, 15 admit no size strictly between 3/7 and 13/30; at 7 and
+14 the only candidate size gives density exactly 3/7, excluded by Theorem A; index 16 is 83/192 (82 is excluded by
+Theorem A).
 
 ## Proof
 Excess of a codeword c: share grids 1 + D/2 - sh(c), sh(c) = sum_{v in N[c]} 1/|I(v)| (D = 4, 5); 4.6.12:
