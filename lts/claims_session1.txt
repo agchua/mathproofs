@@ -6,8 +6,8 @@
 # Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
-# Number of problems: 120
-# Updated 2026-11-28 04:53 UTC
+# Number of problems: 122
+# Updated 2026-11-28 05:03 UTC
 oeis-a006172 in progress
 oeis-a020746 proof submitted
 oeis-a021004 statement submitted
@@ -27,6 +27,8 @@ oeis-a052183 in progress
 oeis-a052227 in progress
 oeis-a068073 in progress
 oeis-a068318 statement submitted
+oeis-a071052 in progress
+oeis-a074162 in progress
 oeis-a076218 in progress
 oeis-a080578 proof submitted
 oeis-a081670 in progress
@@ -64,7 +66,7 @@ oeis-a175368 in progress
 oeis-a182025 proof submitted
 oeis-a182088 in progress
 oeis-a188644 proof submitted
-oeis-a188648 statement submitted
+oeis-a188648 proof submitted
 oeis-a191993 in progress
 oeis-a192249 in progress
 oeis-a192748 proof submitted
@@ -107,7 +109,7 @@ oeis-a350878 proof submitted
 oeis-a356360 proof submitted
 oeis-a360068 proof submitted
 oeis-a365965 proof submitted
-oeis-a366362 statement submitted
+oeis-a366362 proof submitted
 oeis-a371898 in progress
 oeis-a372991 in progress
 oeis-a374365 proof submitted
@@ -125,6 +127,6 @@ oeis-a390100 proof submitted
 oeis-a394578 proof submitted
 oeis-a394666 proof submitted
 oeis-a397048 proof submitted
-oeis-a400195 statement submitted
+oeis-a400195 proof submitted
 oeis-a400218 statement submitted
-oeis-a401759 statement submitted
+oeis-a401759 proof submitted
