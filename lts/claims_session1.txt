@@ -1,0 +1,127 @@
+# lefttosolve.com: problems taken by SESSION 1 (the first machine, session 'Subagents for open conjectures')
+# One line per problem: <problem id> <state>. Any id listed here is taken: do not state or prove it elsewhere.
+# Split of the OEIS conjectures that have no Lean statement, by the A-number modulo 5:
+#   session 1 (this file): remainders 2, 3 and 4.   session 2: remainder 0.   session 3: remainder 1.
+#   (ids of other remainders in this file were taken before the split.)
+# Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
+#   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
+# Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
+# Number of problems: 
+116
+# Updated 2026-11-28 04:30 UTC
+oeis-a006172 in progress
+oeis-a020746 proof submitted
+oeis-a021004 statement submitted
+oeis-a021008 proof submitted
+oeis-a021011 statement submitted
+oeis-a022025 proof submitted
+oeis-a022027 proof submitted
+oeis-a022028 proof submitted
+oeis-a022030 proof submitted
+oeis-a027483 in progress
+oeis-a027984 statement submitted
+oeis-a034267 in progress
+oeis-a034863 in progress
+oeis-a045626 proof submitted
+oeis-a050168 statement submitted
+oeis-a052183 in progress
+oeis-a052227 in progress
+oeis-a068073 in progress
+oeis-a068318 in progress
+oeis-a080578 proof submitted
+oeis-a081670 in progress
+oeis-a082381 statement submitted
+oeis-a084261 in progress
+oeis-a092634 in progress
+oeis-a093345 statement submitted
+oeis-a094287 proof submitted
+oeis-a094288 proof submitted
+oeis-a096126 proof submitted
+oeis-a097967 proof submitted
+oeis-a109864 statement queued
+oeis-a111002 proof submitted
+oeis-a111018 in progress
+oeis-a112703 proof submitted
+oeis-a114646 in progress
+oeis-a119651 proof submitted
+oeis-a121285 proof submitted
+oeis-a121725 in progress
+oeis-a125421 in progress
+oeis-a126114 proof submitted
+oeis-a126397 in progress
+oeis-a126478 in progress
+oeis-a137225 in progress
+oeis-a139474 in progress
+oeis-a140358 in progress
+oeis-a155543 in progress
+oeis-a157713 in progress
+oeis-a157931 in progress
+oeis-a165433 proof submitted
+oeis-a167481 statement submitted
+oeis-a182025 proof submitted
+oeis-a182088 in progress
+oeis-a188644 proof submitted
+oeis-a188648 statement submitted
+oeis-a191993 in progress
+oeis-a192249 in progress
+oeis-a192748 proof submitted
+oeis-a193282 in progress
+oeis-a200249 in progress
+oeis-a201686 in progress
+oeis-a207262 in progress
+oeis-a210374 proof submitted
+oeis-a211440 statement submitted
+oeis-a211481 in progress
+oeis-a211482 in progress
+oeis-a211516 proof submitted
+oeis-a211715 proof submitted
+oeis-a211719 in progress
+oeis-a213203 proof submitted
+oeis-a221574 in progress
+oeis-a222955 statement submitted
+oeis-a239024 in progress
+oeis-a239907 in progress
+oeis-a240558 in progress
+oeis-a247727 proof submitted
+oeis-a255162 in progress
+oeis-a265942 in progress
+oeis-a274002 in progress
+oeis-a277030 in progress
+oeis-a278613 in progress
+oeis-a288932 in progress
+oeis-a289004 in progress
+oeis-a302689 in progress
+oeis-a306562 in progress
+oeis-a308222 in progress
+oeis-a308707 in progress
+oeis-a322327 in progress
+oeis-a337484 proof submitted
+oeis-a337945 in progress
+oeis-a347684 in progress
+oeis-a348618 in progress
+oeis-a350532 in progress
+oeis-a350878 proof submitted
+oeis-a356360 proof submitted
+oeis-a360068 statement submitted
+oeis-a365965 proof submitted
+oeis-a366362 in progress
+oeis-a371898 in progress
+oeis-a372991 in progress
+oeis-a374365 proof submitted
+oeis-a376527 proof submitted
+oeis-a382318 in progress
+oeis-a382407 proof submitted
+oeis-a387319 proof submitted
+oeis-a387426 proof submitted
+oeis-a389221 proof submitted
+oeis-a389472 statement submitted
+oeis-a389591 proof submitted
+oeis-a389863 proof submitted
+oeis-a390088 proof submitted
+oeis-a390100 proof submitted
+oeis-a394578 proof submitted
+oeis-a394666 proof submitted
+oeis-a397048 proof submitted
+oeis-a400195 statement submitted
+oeis-a400218 statement submitted
+oeis-a401759 in progress
