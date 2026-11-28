@@ -6,8 +6,8 @@
 # Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
-# Number of problems: 122
-# Updated 2026-11-28 05:13 UTC
+# Number of problems: 123
+# Updated 2026-11-28 05:33 UTC
 oeis-a006172 in progress
 oeis-a020746 proof submitted
 oeis-a021004 statement submitted
@@ -18,7 +18,7 @@ oeis-a022027 proof submitted
 oeis-a022028 proof submitted
 oeis-a022030 proof submitted
 oeis-a027483 in progress
-oeis-a027984 statement submitted
+oeis-a027984 proof submitted
 oeis-a034267 in progress
 oeis-a034863 in progress
 oeis-a045626 proof submitted
@@ -64,7 +64,7 @@ oeis-a165433 proof submitted
 oeis-a167481 statement submitted
 oeis-a175368 in progress
 oeis-a182025 proof submitted
-oeis-a182088 statement submitted
+oeis-a182088 proof submitted
 oeis-a188644 proof submitted
 oeis-a188648 proof submitted
 oeis-a191993 in progress
@@ -87,17 +87,18 @@ oeis-a222955 statement submitted
 oeis-a239024 in progress
 oeis-a239907 in progress
 oeis-a240558 in progress
+oeis-a243927 in progress
 oeis-a247727 proof submitted
 oeis-a255162 in progress
-oeis-a265942 in progress
-oeis-a274002 in progress
+oeis-a265942 statement submitted
+oeis-a274002 statement queued
 oeis-a277030 in progress
-oeis-a278613 in progress
+oeis-a278613 statement queued
 oeis-a288932 in progress
 oeis-a289004 in progress
-oeis-a302689 in progress
+oeis-a302689 statement submitted
 oeis-a306562 in progress
-oeis-a308222 in progress
+oeis-a308222 statement queued
 oeis-a308707 in progress
 oeis-a322327 in progress
 oeis-a337484 proof submitted
