@@ -1,0 +1,22 @@
+v=182 k=5 q=90 C(k,2)=10 p=9 s=0 seed=1182 seconds=1000000000 cpu_limit=300 max_witnesses=1
+classes 3134634 distinct_masks 3134634 enum_seconds 3.625 enum_cpu 3.219 peak_MB 111
+parity types (odd distances: masks): 0:145809 4:996219 6:1992606
+group sizes by lowest distance: 1:354235 2:317161 3:293945 4:261522 5:241571 6:213190 7:195713 8:171370 9:156058 10:135760 11:122611 12:105153 ...
+progress search 31 s (cpu 26.44 s): restarts 23 nodes 46000000 best 8 witnesses 0
+progress search 62 s (cpu 46.08 s): restarts 39 nodes 78000000 best 8 witnesses 0
+progress search 93 s (cpu 65.94 s): restarts 56 nodes 112000000 best 8 witnesses 0
+progress search 125 s (cpu 84.00 s): restarts 71 nodes 142000000 best 8 witnesses 0
+progress search 166 s (cpu 95.28 s): restarts 80 nodes 160000000 best 8 witnesses 0
+progress search 197 s (cpu 113.64 s): restarts 95 nodes 190000000 best 8 witnesses 0
+progress search 235 s (cpu 133.08 s): restarts 111 nodes 222000000 best 8 witnesses 0
+progress search 267 s (cpu 152.25 s): restarts 127 nodes 254000000 best 8 witnesses 0
+progress search 298 s (cpu 171.56 s): restarts 143 nodes 286000000 best 8 witnesses 0
+progress search 329 s (cpu 197.30 s): restarts 165 nodes 330000000 best 8 witnesses 0
+progress search 359 s (cpu 223.72 s): restarts 188 nodes 376000000 best 8 witnesses 0
+progress search 390 s (cpu 246.39 s): restarts 207 nodes 414000000 best 8 witnesses 0
+progress search 420 s (cpu 270.47 s): restarts 228 nodes 456000000 best 8 witnesses 0
+progress search 453 s (cpu 283.91 s): restarts 239 nodes 478000000 best 8 witnesses 0
+done: restarts 253 nodes 505606144 seconds 476.80 search_seconds 473.12 nodes_per_sec 1068652 search_cpu 300.02 nodes_per_cpu_sec 1685266 witnesses 0 first_witness_s -1.00 first_witness_cpu -1.00
+max-blocks histogram over restarts: 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:253 9:0
+deepest partial (first found): 8 blocks {0,1,55,88,120} {0,2,19,44,103} {0,21,24,31,92} {0,4,13,64,80} {0,8,43,48,82} {0,20,26,72,125} {0,11,47,69,97} {0,15,27,56,93} declared unused: uncovered: 14 18 23 30 38 45 49 70 73 75 (10 uncovered, 5 odd)
+peak_MB 137

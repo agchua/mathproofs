@@ -1,0 +1,3 @@
+(v,k)=(146,9) slices done 64/64; classes 291506380 (per parity type: {0: 4, 8: 103896, 14: 27223200, 18: 118907580, 20: 145271700}); classes with distance 1: 150770178; complement tests: 59453790; realisation nodes 109868257290; cpu 61644.5 s
+perfect families (distinct): 0
+COMPLETE: (146,9) has 0 perfect families

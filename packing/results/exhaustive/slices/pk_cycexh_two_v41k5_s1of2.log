@@ -1,0 +1,4 @@
+# start v=41 k=5 q=20 slice=1 m=2
+FAMILY m=0000000000000000000000000007e229 {0,1,15,19,25} {0,7,9,12,20}
+FAMILY m=00000000000000000000000000029e4d {0,7,10,11,23} {0,2,8,17,22}
+# done v=41 k=5 slice=1 m=2 classes=896 with_d1=367 queries=367 realise_nodes=13145 families=2 cpu=0.02 types=0:896,

@@ -1,0 +1,20 @@
+v=243 k=5 q=121 C(k,2)=10 p=12 s=1 seed=1243 seconds=1000000000 cpu_limit=300 max_witnesses=1
+classes 11493612 distinct_masks 11493612 enum_seconds 12.985 enum_cpu 10.641 peak_MB 407
+group sizes by lowest distance: 1:949278 2:899876 3:830878 4:784748 5:721397 6:680761 7:622770 8:585131 9:534364 10:499654 11:453702 12:423622 ...
+progress search 30 s (cpu 27.39 s): restarts 26 nodes 52000000 best 11 witnesses 0
+progress search 61 s (cpu 53.72 s): restarts 51 nodes 102000000 best 11 witnesses 0
+progress search 91 s (cpu 81.33 s): restarts 78 nodes 156000000 best 11 witnesses 0
+progress search 121 s (cpu 108.86 s): restarts 104 nodes 208000000 best 11 witnesses 0
+progress search 154 s (cpu 130.05 s): restarts 125 nodes 250000000 best 11 witnesses 0
+progress search 185 s (cpu 143.62 s): restarts 136 nodes 272000000 best 11 witnesses 0
+progress search 216 s (cpu 158.91 s): restarts 149 nodes 298000000 best 11 witnesses 0
+progress search 247 s (cpu 174.77 s): restarts 163 nodes 326000000 best 11 witnesses 0
+progress search 279 s (cpu 191.70 s): restarts 178 nodes 356000000 best 11 witnesses 0
+progress search 310 s (cpu 211.73 s): restarts 195 nodes 390000000 best 11 witnesses 0
+progress search 341 s (cpu 234.20 s): restarts 216 nodes 432000000 best 11 witnesses 0
+progress search 371 s (cpu 256.55 s): restarts 237 nodes 474000000 best 11 witnesses 0
+progress search 401 s (cpu 281.31 s): restarts 260 nodes 520000000 best 11 witnesses 0
+done: restarts 278 nodes 555619328 seconds 437.25 search_seconds 424.14 nodes_per_sec 1309990 search_cpu 300.02 nodes_per_cpu_sec 1851968 witnesses 0 first_witness_s -1.00 first_witness_cpu -1.00
+max-blocks histogram over restarts: 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:278 12:0
+deepest partial (first found): 11 blocks {0,1,34,116,140} {0,2,7,28,90} {0,19,22,59,130} {0,4,74,124,142} {0,11,69,75,129} {0,8,23,53,89} {0,9,47,72,156} {0,10,95,112,143} {0,44,86,99,166} {0,14,49,65,92} {0,32,73,93,149} declared unused: 12 uncovered: 29 39 46 52 57 79 91 97 98 107 (10 uncovered, 7 odd)
+peak_MB 601

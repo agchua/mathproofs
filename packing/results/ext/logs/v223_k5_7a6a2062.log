@@ -1,0 +1,20 @@
+v=223 k=5 q=111 C(k,2)=10 p=11 s=1 seed=1223 seconds=1000000000 cpu_limit=300 max_witnesses=1
+classes 7968801 distinct_masks 7968801 enum_seconds 14.500 enum_cpu 6.953 peak_MB 282
+group sizes by lowest distance: 1:717910 2:677000 3:619148 4:582329 5:530700 6:496696 7:450910 8:420623 9:379394 10:352603 11:316513 12:292177 ...
+progress search 31 s (cpu 24.72 s): restarts 26 nodes 52000000 best 10 witnesses 0
+progress search 62 s (cpu 49.92 s): restarts 54 nodes 108000000 best 10 witnesses 0
+progress search 93 s (cpu 72.95 s): restarts 79 nodes 158000000 best 10 witnesses 0
+progress search 123 s (cpu 90.86 s): restarts 98 nodes 196000000 best 10 witnesses 0
+progress search 154 s (cpu 118.08 s): restarts 127 nodes 254000000 best 10 witnesses 0
+progress search 184 s (cpu 141.03 s): restarts 151 nodes 302000000 best 10 witnesses 0
+progress search 215 s (cpu 164.06 s): restarts 175 nodes 350000000 best 10 witnesses 0
+progress search 246 s (cpu 186.08 s): restarts 198 nodes 396000000 best 10 witnesses 0
+progress search 276 s (cpu 207.42 s): restarts 219 nodes 438000000 best 10 witnesses 0
+progress search 307 s (cpu 230.45 s): restarts 243 nodes 486000000 best 10 witnesses 0
+progress search 337 s (cpu 250.02 s): restarts 264 nodes 528000000 best 10 witnesses 0
+progress search 368 s (cpu 268.98 s): restarts 284 nodes 568000000 best 10 witnesses 0
+progress search 399 s (cpu 287.08 s): restarts 303 nodes 606000000 best 10 witnesses 0
+done: restarts 317 nodes 632461312 seconds 431.23 search_seconds 416.36 nodes_per_sec 1519029 search_cpu 300.02 nodes_per_cpu_sec 2108095 witnesses 0 first_witness_s -1.00 first_witness_cpu -1.00
+max-blocks histogram over restarts: 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:317 11:0
+deepest partial (first found): 10 blocks {0,1,15,99,131} {0,2,52,89,129} {0,16,85,88,153} {0,4,51,64,106} {0,22,58,63,119} {0,6,33,45,54} {0,19,26,57,100} {0,20,28,110,140} {0,10,34,59,105} {0,17,35,79,108} declared unused: 11 uncovered: 23 53 66 67 75 76 78 80 101 109 (10 uncovered, 6 odd)
+peak_MB 380

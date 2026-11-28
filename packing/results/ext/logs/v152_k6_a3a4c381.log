@@ -1,0 +1,52 @@
+v=152 k=6 q=75 C(k,2)=15 p=5 s=0 seed=1152 seconds=1000000000 cpu_limit=1200 max_witnesses=1
+classes 21081822 distinct_masks 21080391 enum_seconds 24.375 enum_cpu 21.047 peak_MB 766
+parity types (odd distances: masks): 0:189915 5:3441120 8:10501836 9:6947520
+group sizes by lowest distance: 1:4309652 2:3472727 3:2926631 4:2328886 5:1927876 6:1489750 7:1212137 8:918683 9:720224 10:529549 11:402730 12:283033 ...
+progress search 34 s (cpu 27.86 s): restarts 3 nodes 6000000 best 4 witnesses 0
+progress search 78 s (cpu 57.30 s): restarts 6 nodes 12000000 best 4 witnesses 0
+progress search 121 s (cpu 85.28 s): restarts 9 nodes 18000000 best 4 witnesses 0
+progress search 155 s (cpu 105.41 s): restarts 11 nodes 22000000 best 4 witnesses 0
+progress search 191 s (cpu 132.81 s): restarts 14 nodes 28000000 best 4 witnesses 0
+progress search 244 s (cpu 162.59 s): restarts 17 nodes 34000000 best 4 witnesses 0
+progress search 287 s (cpu 191.22 s): restarts 20 nodes 40000000 best 4 witnesses 0
+progress search 329 s (cpu 220.19 s): restarts 23 nodes 46000000 best 4 witnesses 0
+progress search 367 s (cpu 248.02 s): restarts 26 nodes 52000000 best 4 witnesses 0
+progress search 407 s (cpu 266.11 s): restarts 28 nodes 56000000 best 4 witnesses 0
+progress search 438 s (cpu 287.53 s): restarts 30 nodes 60000000 best 4 witnesses 0
+progress search 472 s (cpu 316.70 s): restarts 33 nodes 66000000 best 4 witnesses 0
+progress search 509 s (cpu 345.05 s): restarts 36 nodes 72000000 best 4 witnesses 0
+progress search 544 s (cpu 373.38 s): restarts 39 nodes 78000000 best 4 witnesses 0
+progress search 588 s (cpu 403.22 s): restarts 42 nodes 84000000 best 4 witnesses 0
+progress search 630 s (cpu 421.94 s): restarts 44 nodes 88000000 best 4 witnesses 0
+progress search 663 s (cpu 442.45 s): restarts 46 nodes 92000000 best 4 witnesses 0
+progress search 699 s (cpu 471.12 s): restarts 49 nodes 98000000 best 4 witnesses 0
+progress search 735 s (cpu 499.92 s): restarts 52 nodes 104000000 best 4 witnesses 0
+progress search 770 s (cpu 527.34 s): restarts 55 nodes 110000000 best 4 witnesses 0
+progress search 807 s (cpu 556.30 s): restarts 58 nodes 116000000 best 4 witnesses 0
+progress search 838 s (cpu 583.44 s): restarts 61 nodes 122000000 best 4 witnesses 0
+progress search 871 s (cpu 604.19 s): restarts 63 nodes 126000000 best 4 witnesses 0
+progress search 911 s (cpu 632.14 s): restarts 66 nodes 132000000 best 4 witnesses 0
+progress search 946 s (cpu 659.86 s): restarts 69 nodes 138000000 best 4 witnesses 0
+progress search 988 s (cpu 688.41 s): restarts 72 nodes 144000000 best 4 witnesses 0
+progress search 1022 s (cpu 718.06 s): restarts 75 nodes 150000000 best 4 witnesses 0
+progress search 1061 s (cpu 754.14 s): restarts 79 nodes 158000000 best 4 witnesses 0
+progress search 1094 s (cpu 784.31 s): restarts 82 nodes 164000000 best 4 witnesses 0
+progress search 1132 s (cpu 813.05 s): restarts 85 nodes 170000000 best 4 witnesses 0
+progress search 1164 s (cpu 834.77 s): restarts 87 nodes 174000000 best 4 witnesses 0
+progress search 1200 s (cpu 864.53 s): restarts 90 nodes 180000000 best 4 witnesses 0
+progress search 1244 s (cpu 895.95 s): restarts 93 nodes 186000000 best 4 witnesses 0
+progress search 1285 s (cpu 916.89 s): restarts 95 nodes 190000000 best 4 witnesses 0
+progress search 1327 s (cpu 946.77 s): restarts 98 nodes 196000000 best 4 witnesses 0
+progress search 1373 s (cpu 976.80 s): restarts 101 nodes 202000000 best 4 witnesses 0
+progress search 1405 s (cpu 997.08 s): restarts 103 nodes 206000000 best 4 witnesses 0
+progress search 1445 s (cpu 1027.20 s): restarts 106 nodes 212000000 best 4 witnesses 0
+progress search 1475 s (cpu 1047.88 s): restarts 108 nodes 216000000 best 4 witnesses 0
+progress search 1517 s (cpu 1078.97 s): restarts 111 nodes 222000000 best 4 witnesses 0
+progress search 1551 s (cpu 1108.02 s): restarts 114 nodes 228000000 best 4 witnesses 0
+progress search 1582 s (cpu 1136.44 s): restarts 117 nodes 234000000 best 4 witnesses 0
+progress search 1622 s (cpu 1172.50 s): restarts 121 nodes 242000000 best 4 witnesses 0
+progress search 1654 s (cpu 1192.41 s): restarts 123 nodes 246000000 best 4 witnesses 0
+done: restarts 124 nodes 247674880 seconds 1686.81 search_seconds 1662.02 nodes_per_sec 149021 search_cpu 1200.02 nodes_per_cpu_sec 206393 witnesses 0 first_witness_s -1.00 first_witness_cpu -1.00
+max-blocks histogram over restarts: 0:0 1:0 2:0 3:0 4:124 5:0
+deepest partial (first found): 4 blocks {0,1,17,58,61,88} {0,14,40,42,47,62} {0,31,55,63,67,101} {0,6,45,56,74,99} declared unused: uncovered: 9 10 13 19 21 23 35 37 49 52 66 69 72 73 75 (15 uncovered, 11 odd)
+peak_MB 780

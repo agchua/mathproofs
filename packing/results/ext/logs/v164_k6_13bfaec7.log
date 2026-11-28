@@ -1,0 +1,8 @@
+v=164 k=6 q=81 C(k,2)=15 p=5 s=6 seed=1164 seconds=1000000000 cpu_limit=1200 max_witnesses=1
+classes 33381376 distinct_masks 33379696 enum_seconds 49.312 enum_cpu 33.875 peak_MB 1213
+parity types (odd distances: masks): 0:332688 5:5473168 8:16563280 9:11010560
+group sizes by lowest distance: 1:6309224 2:5178055 3:4432541 4:3601002 5:3036097 6:2406217 7:2001557 8:1562376 9:1260522 10:960087 11:757265 12:557392 ...
+WITNESS 1 at 1.50 s (cpu 35.88 s), nodes 542005: {0,2,16,56,60,69} {0,1,27,62,91,119} {0,5,24,39,75,117} {0,7,32,38,50,87} {0,3,20,68,79,101} unused: 8 10 21 23 30 41
+done: restarts 1 nodes 542005 seconds 51.38 search_seconds 1.52 nodes_per_sec 357523 search_cpu 2.00 nodes_per_cpu_sec 271002 witnesses 1 first_witness_s 1.50 first_witness_cpu 2.00
+max-blocks histogram over restarts: 0:0 1:0 2:0 3:0 4:0 5:1
+peak_MB 1239

@@ -1,0 +1,6 @@
+﻿Nc=740113 N5=23683600 N8=14077440 N9=0 orbsum(header)=23683600; logs missing for 0 slices []
+first blocks done 740113 of 740113; missing 0
+cpu per first block: mean 1.7 ms, min 0.0, max 31.2; extrapolated total 1236 cpu-s (0.34 cpu-h)
+weighted totals over done blocks: orbit sum 23683600, (5,9) disjoint pairs 35226482479056, perfect families 0
+FAMILY lines: 0
+COMPLETE: first-block type count 23683600 = orbit sum 23683600; weighted scan/pair sum 35226482479056; perfect (128,7) families 0

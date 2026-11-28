@@ -1,0 +1,25 @@
+v=153 k=6 q=76 C(k,2)=15 p=5 s=1 seed=1153 seconds=1000000000 cpu_limit=1200 max_witnesses=1
+classes 24512288 distinct_masks 24510832 enum_seconds 34.219 enum_cpu 24.328 peak_MB 891
+group sizes by lowest distance: 1:4824575 2:4118779 3:3321963 4:2773958 5:2183982 6:1809332 7:1382259 8:1110616 9:837014 10:647463 11:467438 12:352604 ...
+progress search 36 s (cpu 29.75 s): restarts 5 nodes 10000000 best 4 witnesses 0
+progress search 75 s (cpu 53.17 s): restarts 9 nodes 18000000 best 4 witnesses 0
+progress search 108 s (cpu 76.78 s): restarts 13 nodes 26000000 best 4 witnesses 0
+progress search 139 s (cpu 94.80 s): restarts 16 nodes 32000000 best 4 witnesses 0
+progress search 176 s (cpu 123.31 s): restarts 21 nodes 42000000 best 4 witnesses 0
+progress search 224 s (cpu 145.97 s): restarts 25 nodes 50000000 best 4 witnesses 0
+progress search 256 s (cpu 170.34 s): restarts 29 nodes 58000000 best 4 witnesses 0
+progress search 291 s (cpu 191.70 s): restarts 33 nodes 66000000 best 4 witnesses 0
+progress search 327 s (cpu 220.59 s): restarts 38 nodes 76000000 best 4 witnesses 0
+progress search 370 s (cpu 249.36 s): restarts 43 nodes 86000000 best 4 witnesses 0
+progress search 404 s (cpu 272.12 s): restarts 47 nodes 94000000 best 4 witnesses 0
+progress search 435 s (cpu 295.27 s): restarts 51 nodes 102000000 best 4 witnesses 0
+progress search 468 s (cpu 322.69 s): restarts 56 nodes 112000000 best 4 witnesses 0
+progress search 508 s (cpu 351.58 s): restarts 61 nodes 122000000 best 4 witnesses 0
+progress search 546 s (cpu 379.95 s): restarts 66 nodes 132000000 best 4 witnesses 0
+progress search 586 s (cpu 404.02 s): restarts 70 nodes 140000000 best 4 witnesses 0
+progress search 622 s (cpu 420.81 s): restarts 73 nodes 146000000 best 4 witnesses 0
+progress search 660 s (cpu 448.81 s): restarts 78 nodes 156000000 best 4 witnesses 0
+WITNESS 1 at 669.41 s (cpu 480.89 s), nodes 158874340: {0,9,46,63,97,112} {0,2,26,44,57,71} {0,8,38,60,81,100} {0,6,7,10,39,74} {0,20,25,36,48,95} unused: 76
+done: restarts 80 nodes 158874340 seconds 703.91 search_seconds 669.42 nodes_per_sec 237331 search_cpu 456.56 nodes_per_cpu_sec 347979 witnesses 1 first_witness_s 669.41 first_witness_cpu 456.56
+max-blocks histogram over restarts: 0:0 1:0 2:0 3:0 4:79 5:1
+peak_MB 904
