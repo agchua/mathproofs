@@ -7,7 +7,7 @@
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
 # Number of problems: 467
-# Updated 2026-11-28 16:15 UTC
+# Updated 2026-11-28 17:05 UTC
 oeis-a003067 statement submitted
 oeis-a004735 proof submitted
 oeis-a005555 proof submitted
@@ -50,7 +50,7 @@ oeis-a065919 proof submitted
 oeis-a068073 proof submitted
 oeis-a068318 proof submitted
 oeis-a068962 proof submitted
-oeis-a071052 proof submitted
+oeis-a071052 in progress
 oeis-a072989 in progress
 oeis-a074162 proof submitted
 oeis-a076218 proof submitted
