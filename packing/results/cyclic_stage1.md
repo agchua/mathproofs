@@ -75,9 +75,9 @@ witness. That fits the v = 2 mod 4 parity rule, since (62-2)/4 = 15 is odd.
 
 ## Reproduce
 ```
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\User\mamser\packing\tools\cc.ps1 C:\Users\User\mamser\packing\src\pk_cyc.c
-python C:\Users\User\mamser\packing\src\check_enum.py
-cd C:\Users\User\mamser\packing
+powershell -NoProfile -ExecutionPolicy Bypass -File <packing>\tools\cc.ps1 <packing>\src\pk_cyc.c
+python <packing>\src\check_enum.py
+cd <packing>
 bin\pk_cyc.exe 143 5 11 900 results\cyc_v143_k5.jsonl 300      (seeds: 143:11 144:12 146:13 167:14 123,6:15 124,6:16 162:17 122,6:18 122,5:19; 41:1 61:2)
 python verify\pk_verify.py cyclic results\cyc_v143_k5.jsonl
 ```

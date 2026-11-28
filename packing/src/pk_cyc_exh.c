@@ -26,7 +26,9 @@ static double cpu_now(void) { u64 c, e, k, u; if (!GetProcessTimes(GetCurrentPro
 
 #define MAXK 16
 #define MAXP 16
-#define ROOT "C:\\Users\\User\\mamser\\packing\\"
+#ifndef ROOT
+#define ROOT "" /* output paths are relative to the current directory: run from the packing folder */
+#endif
 
 static int V, K, Q, P, S, C2, EVENV;
 static u128 FULLQ, ODDB;

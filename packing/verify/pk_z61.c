@@ -252,7 +252,7 @@ static int generic_mode(int argc, char **argv) {
     if ((2 * H) % pairs) { printf("q=%d not divisible by C(k,2)=%d: no perfect family\n", 2 * H, pairs); return 0; }
     P = 2 * H / pairs;
     char path[512];
-    snprintf(path, sizeof path, "C:\\Users\\User\\mamser\\packing\\logs\\pk_z61_generic_v%d_k%d.log", V, K);
+    snprintf(path, sizeof path, "logs\\pk_z61_generic_v%d_k%d.log", V, K);
     LOGF = fopen(path, "w");
     double t0 = cpu_seconds();
     TypeSet T; type_init(&T);
@@ -313,12 +313,12 @@ static int spec_mode(int argc, char **argv) {
     V = 122; K = 6; M = 61; H = 30; FULL = (1ULL << 60) - 1;
     init_ctab();
     char path[512];
-    snprintf(path, sizeof path, "C:\\Users\\User\\mamser\\packing\\logs\\pk_z61_v122_k6_%s%dof%d.log",
+    snprintf(path, sizeof path, "logs\\pk_z61_v122_k6_%s%dof%d.log",
              ONLY5 ? "spec5_s" : (maxfirst >= 0 ? "test_s" : "s"), slice, nslices);
     LOGF = fopen(path, "w");
     FILE *SOLF = 0;
     if (!ONLY5) {
-        snprintf(path, sizeof path, "C:\\Users\\User\\mamser\\packing\\results\\z61_v122_k6_%s%dof%d.jsonl",
+        snprintf(path, sizeof path, "results\\z61_v122_k6_%s%dof%d.jsonl",
                  maxfirst >= 0 ? "test_s" : "s", slice, nslices);
         SOLF = fopen(path, "w");
     }

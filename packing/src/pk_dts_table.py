@@ -3,10 +3,10 @@ Reads the 'summary' lines the driver collected (packing\\logs\\dts_stage1_summar
 Times are CPU seconds of the search process (the machine is shared; wall time is reported separately).
 mean_moves_est = (moves of all runs, solved + censored) / successes  (MLE for an exponential time-to-solution).
 """
-import sys, re, statistics, math, collections, glob
+import sys, re, statistics, math, collections, glob, os
 
 # one run = one log packing\logs\dts_n*_k*_M*_s*.log (aborted runs renamed *_aborted.log are skipped); last summary line wins
-paths = sys.argv[1:] or [p for p in glob.glob(r"C:\Users\User\mamser\packing\logs\dts_n*_k*_M*_s*.log") if "aborted" not in p]
+paths = sys.argv[1:] or [p for p in glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "logs", "dts_n*_k*_M*_s*.log")) if "aborted" not in p]
 rows = collections.defaultdict(list)
 for path in paths:
     summ = [l for l in open(path) if l.startswith("summary")]

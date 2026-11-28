@@ -14,8 +14,9 @@ import re
 import subprocess
 import sys
 import time
+from pathlib import Path
 
-EXE = r"C:\Users\User\mamser\packing\bin\pk_cyc.exe"
+EXE = str(Path(__file__).resolve().parent.parent / "bin" / "pk_cyc.exe")
 
 
 def valid(block, v):

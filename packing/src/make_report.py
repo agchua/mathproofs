@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\User\mamser\packing")
+ROOT = Path(__file__).resolve().parent.parent
 cases = [(41, 5), (61, 5), (141, 5), (143, 5), (144, 5), (146, 5), (162, 5), (167, 5), (122, 6), (123, 6), (124, 6)]
 if len(sys.argv) > 1:
     cases = [tuple(map(int, a.split(","))) for a in sys.argv[1:]]

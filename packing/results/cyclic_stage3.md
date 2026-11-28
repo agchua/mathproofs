@@ -139,7 +139,7 @@ Every family found is appended to `results\cyc_v<v>_k<k>.jsonl`, and the aggrega
   - A second call skipped all three values (resume works).
   - The test folder was deleted afterwards.
 
-## 5. Commands (run from C:\Users\User\mamser\packing; at most 2 pk processes at once unless the manager allows more)
+## 5. Commands (run from <packing>; at most 2 pk processes at once unless the manager allows more)
 ### A: tables (cheapest first)
 ```
 python src\pk_cyc_table.py 5 182 257 300 2 results\ext

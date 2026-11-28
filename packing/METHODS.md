@@ -56,14 +56,14 @@ The upper bound J(v,k) is not formalised. Only existence is.
 
 ## Reproduce one result
 
-From `C:\Users\User\mamser\packing`:
+From the `packing` folder:
 
 ```powershell
 python verify\pk_verify.py cyclic results\cyc_v162_k5.jsonl
 ```
 
 ```powershell
-& "C:\Users\User\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe" lean\Thm_cyclic_v162_k5.lean
+& "$env:USERPROFILE\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe" lean\Thm_cyclic_v162_k5.lean
 ```
 
 ```powershell

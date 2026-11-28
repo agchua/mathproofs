@@ -10,7 +10,7 @@ summary lines -> packing\\logs\\dts_stage1_summary.txt, driver log -> packing\\l
 """
 import subprocess, sys, time, os, datetime
 
-ROOT = r"C:\Users\User\mamser\packing"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXE = os.path.join(ROOT, "bin", "pk_dts.exe")
 LOGS = os.path.join(ROOT, "logs")
 RES = os.path.join(ROOT, "results")

@@ -12,7 +12,7 @@ Resume: --start <next index>, or --skip-done to skip choices already present in 
 """
 import argparse, itertools, json, os, re, subprocess, sys, time
 
-ROOT = r"C:\Users\User\mamser\packing"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXE = os.path.join(ROOT, "bin", "pk_dtd.exe")
 TMP = os.path.join(ROOT, "logs", "dtd_repair_tmp")
 

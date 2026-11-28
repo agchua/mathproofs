@@ -33,12 +33,12 @@ All 32 written completions pass `pk_verify.py dts` (`logs\dtd_repair_val_solutio
 
 ## Commands for the real experiment (do not start before "go"; at most 2 processes)
 ```
-cd C:\Users\User\mamser\packing\logs
-$d="C:\Users\User\mamser\packing\src\pk_dtd_repair_all.py"; $rec="C:\Users\User\mamser\packing\lit\dts_incumbents.json"
-$sol="C:\Users\User\mamser\packing\results\dtd_repair_rec111_solutions.jsonl"
-python $d $rec 7 5 111 2 --cpu 60 --procs 2 --mode count --out C:\Users\User\mamser\packing\results\dtd_repair_rec111_r2.jsonl --solutions $sol
-python $d $rec 7 5 111 3 --cpu 60 --procs 2 --mode count --out C:\Users\User\mamser\packing\results\dtd_repair_rec111_r3.jsonl --solutions $sol
-python $d $rec 7 5 111 4 --cpu 60 --procs 2 --mode count --out C:\Users\User\mamser\packing\results\dtd_repair_rec111_r4.jsonl --solutions $sol
+cd <packing>\logs
+$d="<packing>\src\pk_dtd_repair_all.py"; $rec="<packing>\lit\dts_incumbents.json"
+$sol="<packing>\results\dtd_repair_rec111_solutions.jsonl"
+python $d $rec 7 5 111 2 --cpu 60 --procs 2 --mode count --out <packing>\results\dtd_repair_rec111_r2.jsonl --solutions $sol
+python $d $rec 7 5 111 3 --cpu 60 --procs 2 --mode count --out <packing>\results\dtd_repair_rec111_r3.jsonl --solutions $sol
+python $d $rec 7 5 111 4 --cpu 60 --procs 2 --mode count --out <packing>\results\dtd_repair_rec111_r4.jsonl --solutions $sol
 # resume after an interruption: add --skip-done (or --start <next choice index>) to the same command
 ```
 Reading the output:
@@ -48,9 +48,9 @@ Reading the output:
 
 ## If a completion appears: verification
 1. Independent checker. It must PASS with scope ≤ 111:
-   `python C:\Users\User\mamser\packing\verify\pk_verify.py dts C:\Users\User\mamser\packing\results\dtd_repair_rec111_solutions.jsonl`
+   `python <packing>\verify\pk_verify.py dts <packing>\results\dtd_repair_rec111_solutions.jsonl`
 2. Put the solution line in its own witness file:
-   `python -c "l=open(r'C:\Users\User\mamser\packing\results\dtd_repair_rec111_solutions.jsonl').readline(); open(r'C:\Users\User\mamser\packing\results\dts_n7_k5_scope111.json','w').write(l)"`
+   `python -c "l=open(r'<packing>\results\dtd_repair_rec111_solutions.jsonl').readline(); open(r'<packing>\results\dts_n7_k5_scope111.json','w').write(l)"`
 3. Lean certificate. It is kernel-checked by `decide`; `--axioms` prints the axioms used:
-   `python C:\Users\User\mamser\packing\verify\pk_lean_cert.py C:\Users\User\mamser\packing\results\dts_n7_k5_scope111.json --check --axioms`
+   `python <packing>\verify\pk_lean_cert.py <packing>\results\dts_n7_k5_scope111.json --check --axioms`
 4. Check by hand that all 7 rulers have 6 marks and that the maximum mark is ≤ 111. pk_verify reports the scope and the list of unused differences.

@@ -57,7 +57,7 @@ It does not need to be repeated.
 ## 4. Commands
 Build and validate (already done):
 ```
-cd C:\Users\User\mamser\packing
+cd <packing>
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\cc.ps1 src\pk_cyc_exh.c
 bin\pk_cyc_exh.exe count 26 4      (also: 42 5, 50 4, 41 5, 61 5)
 bin\pk_cyc_exh.exe v122test 6 12 1
@@ -65,7 +65,7 @@ bin\pk_cyc_exh.exe v122test 6 12 1
 Full run in 6 slices. Each slice is one below-normal process, so the run manager can start them in any order and
 respect the process limit:
 ```
-cd C:\Users\User\mamser\packing
+cd <packing>
 bin\pk_cyc_exh.exe v122 0 6 > logs\pk_cycexh_s0of6.out
 bin\pk_cyc_exh.exe v122 1 6 > logs\pk_cycexh_s1of6.out
 bin\pk_cyc_exh.exe v122 2 6 > logs\pk_cycexh_s2of6.out

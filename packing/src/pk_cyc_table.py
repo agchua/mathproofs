@@ -24,7 +24,7 @@ import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\User\mamser\packing")
+ROOT = Path(__file__).resolve().parent.parent
 EXE = ROOT / "bin" / "pk_cyc.exe"
 VERIFY = ROOT / "verify" / "pk_verify.py"
 lock = threading.Lock()

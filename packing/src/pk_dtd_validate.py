@@ -6,9 +6,10 @@ import subprocess, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pk_dtd_brute
 
-EXE = os.environ.get("PK_EXE", r"C:\Users\User\mamser\packing\bin\pk_dtd.exe")
-LOG = os.environ.get("PK_VLOG", r"C:\Users\User\mamser\packing\logs\dtd_validate.log")
-SOL = r"C:\Users\User\mamser\packing\results\dtd_validation_solutions.jsonl"
+PK_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EXE = os.environ.get("PK_EXE", os.path.join(PK_ROOT, "bin", "pk_dtd.exe"))
+LOG = os.environ.get("PK_VLOG", os.path.join(PK_ROOT, "logs", "dtd_validate.log"))
+SOL = os.path.join(PK_ROOT, "results", "dtd_validation_solutions.jsonl")
 
 
 def log(s):

@@ -42,7 +42,7 @@ import pk_verify as pv  # noqa: E402
 
 LEAN_DIR = os.path.normpath(os.path.join(HERE, "..", "lean"))
 TEMPLATE = os.path.join(LEAN_DIR, "PkCert.lean")
-LEAN_EXE = r"C:\Users\User\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe"
+LEAN_EXE = os.path.join(os.path.expanduser("~"), ".elan", "toolchains", "leanprover--lean4---v4.37.0-rc1", "bin", "lean.exe")
 
 
 def checker_source():

@@ -3,7 +3,7 @@ PkCert.lean -- kernel-checkable certificates for cyclic packings and difference
 triangle sets.  Core Lean 4 only: no imports, no Mathlib, no lake project.
 
 Check with (no output and exit code 0 means every theorem below was accepted):
-  & "C:\Users\User\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe" "C:\Users\User\mamser\packing\lean\PkCert.lean"
+  & "$env:USERPROFILE\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe" lean\PkCert.lean   (from the packing folder)
 
 The checkers are plain structurally recursive Bool functions on lists of Nat, so the
 kernel can evaluate them; Nat arithmetic/comparisons on literals use the kernel's

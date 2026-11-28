@@ -12,7 +12,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\User\mamser\packing")
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def main():

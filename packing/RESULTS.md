@@ -84,14 +84,14 @@ CPU time: 1,295 s and 2,268 s. The 330 codes are what both complete searches fin
 3. A Lean 4 certificate per case, core Lean only, proved by `decide` (kernel evaluation); `#print axioms` reports no axioms. Files: `lean\Cert_cyclic_v<v>_k<k>_b<J>_axioms.lean`. Each file contains the Boolean checker `cyclicOK` (block sizes, range, no zero or antipodal distance, all distances distinct) and the theorems `cyclicOK v k witness = true` and `witness.length = J`.
 4. A Lean 4 theorem per case that does not go through the Boolean checker: `lean\Thm_cyclic_v<v>_k<k>.lean` defines `IsCyclicPacking v k blocks` (every block has k distinct points below v, and equal ordered differences mod v force the same block and the same ordered pair) and proves `∃ blocks, blocks.length = J ∧ IsCyclicPacking v k blocks` by `decide +kernel`, again with no axioms. `lean\Thm_negative_controls.lean` shows the definition rejects a witness with one point changed. The counting bound itself is not formalised.
 
-Re-run, from `C:\Users\User\mamser\packing`:
+Re-run, from the `packing` folder:
 
 ```powershell
 python verify\pk_verify.py cyclic results\cyc_v143_k5.jsonl
 ```
 
 ```powershell
-& "C:\Users\User\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe" lean\Cert_cyclic_v143_k5_b7_axioms.lean
+& "$env:USERPROFILE\.elan\toolchains\leanprover--lean4---v4.37.0-rc1\bin\lean.exe" lean\Cert_cyclic_v143_k5_b7_axioms.lean
 ```
 
 ## How they were found

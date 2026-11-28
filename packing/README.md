@@ -65,4 +65,4 @@ The notes are in `lit/`. We did not search Google Scholar or MathSciNet, and we 
   - The (128,7) slice logs (52 MB) are left out.
 - **Documents.**
   - `METHODS.md` describes the methods; `RESULTS.md` holds the results, the witnesses and the commands to check them; `results/*_stage*.md` are the stage reports.
-  - They were written during the run, so their file paths refer to the original machine. The run logs and operating notes they mention (`STATUS.md`, `RUNBOOK.md`, `logs/`) are not included.
+  - They were written during the run. Their file paths are relative to this folder, and in the stage reports `<packing>` stands for it. The scripts find their files from their own location; the C programs write to `logs\` and `results\` under the current directory, so run them from this folder. The run logs and operating notes the documents mention (`STATUS.md`, `RUNBOOK.md`, `logs/`) are not included.

@@ -37,7 +37,7 @@ Extrapolating from M = 120 (1.45e6 moves) at 3.3–3.8× per unit:
 So this search, as it stands, will not reach 112 or 111 on this laptop. Getting there needs a gain of 3–4 orders of magnitude, from the algorithm rather than from tuning. One obvious candidate is a much larger exact repair, such as removing 3 rulers and finding a disjoint triple, or an exhaustive completion from good partial states. This is a suggestion for stage 2 and has not been tested.
 
 ## Verification
-- `python C:\Users\User\mamser\packing\verify\pk_verify.py dts C:\Users\User\mamser\packing\results\dts_n7_k5.jsonl` → **4/4 PASS**: scope 120 (s1), 124 (s1, s2), 122 (s1). A separate check confirmed that the claimed scope equals the maximum mark, that every ruler has first gap < last gap, and that the rulers are sorted by length.
+- `python <packing>\verify\pk_verify.py dts <packing>\results\dts_n7_k5.jsonl` → **4/4 PASS**: scope 120 (s1), 124 (s1, s2), 122 (s1). A separate check confirmed that the claimed scope equals the maximum mark, that every ruler has first gap < last gap, and that the rulers are sorted by length.
 - Published incumbents: the entries of `packing\lit\dts_incumbents.json` were copied unchanged into `packing\logs\dts_incumbents_extracted.jsonl`, because the checker reads one object per line. Running the checker on them gives **10/10 PASS**. That includes (7,5) scope 112, which has 7 unused differences: 74, 76, 77, 78, 84, 85, 96. It also includes (8,5) scope 128.
 
 ## Files
@@ -48,20 +48,20 @@ So this search, as it stands, will not reach 112 or 111 on this laptop. Getting 
 ## Remaining commands (ready to run, one process at a time)
 Build (only if the source changed):
 ```
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\User\mamser\packing\tools\cc.ps1 C:\Users\User\mamser\packing\src\pk_dts.c
+powershell -NoProfile -ExecutionPolicy Bypass -File <packing>\tools\cc.ps1 <packing>\src\pk_dts.c
 ```
 Remaining coordinator list, all at once through the driver. It runs one process at a time; END/START are HH:MM wall deadlines (set END to the end of this session's compute turn and START a few minutes before it), and the driver shares the remaining wall time among the jobs in proportion to their CPU limits:
 ```
-cd C:\Users\User\mamser\packing\logs
-python C:\Users\User\mamser\packing\src\pk_dts_run.py END START 7,5,116,1-3,60 7,5,114,3,60 7,5,113,3,60 7,5,112,2,300 7,5,111,1,100000,300
+cd <packing>\logs
+python <packing>\src\pk_dts_run.py END START 7,5,116,1-3,60 7,5,114,3,60 7,5,113,3,60 7,5,112,2,300 7,5,111,1,100000,300
 ```
 Rerunning 116 s1 with the same seed continues the cut-short run, because it replays the same 873k moves first. Optional extra runs to firm up the slope, which reruns the cut-short runs to their full 60 CPU-s:
 ```
-python C:\Users\User\mamser\packing\src\pk_dts_run.py END START 7,5,120,2-5,60 7,5,118,1-3,60 7,5,122,2-3,60
+python <packing>\src\pk_dts_run.py END START 7,5,120,2-5,60 7,5,118,1-3,60 7,5,122,2-3,60
 ```
 Equivalent single runs, in PowerShell:
 ```
-$o="C:\Users\User\mamser\packing\results\dts_n7_k5.jsonl"; $b="C:\Users\User\mamser\packing\bin\pk_dts.exe"; $l="C:\Users\User\mamser\packing\logs"
+$o="<packing>\results\dts_n7_k5.jsonl"; $b="<packing>\bin\pk_dts.exe"; $l="<packing>\logs"
 & $b 7 5 116 1 60 $o > $l\dts_n7_k5_M116_s1.log
 & $b 7 5 116 2 60 $o > $l\dts_n7_k5_M116_s2.log
 & $b 7 5 116 3 60 $o > $l\dts_n7_k5_M116_s3.log
@@ -77,6 +77,6 @@ $o="C:\Users\User\mamser\packing\results\dts_n7_k5.jsonl"; $b="C:\Users\User\mam
 ```
 Afterwards:
 ```
-python C:\Users\User\mamser\packing\src\pk_dts_table.py
-python C:\Users\User\mamser\packing\verify\pk_verify.py dts C:\Users\User\mamser\packing\results\dts_n7_k5.jsonl
+python <packing>\src\pk_dts_table.py
+python <packing>\verify\pk_verify.py dts <packing>\results\dts_n7_k5.jsonl
 ```

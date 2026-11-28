@@ -58,8 +58,8 @@ In my early builds the CPU/wall check ran only every 2^20 nodes. Under starvatio
 
 ## Longer runs, ready to start on "go" (one process at a time unless told otherwise)
 ```
-cd C:\Users\User\mamser\packing\logs
-$b="C:\Users\User\mamser\packing\bin\pk_dtd.exe"; $o="C:\Users\User\mamser\packing\results\dtd_n7_k5.jsonl"
+cd <packing>\logs
+$b="<packing>\bin\pk_dtd.exe"; $o="<packing>\results\dtd_n7_k5.jsonl"
 # requested find runs (specified defaults; PK_HALL=0 reproduces the code used for the table above)
 $env:PK_HALL="0"; $env:PK_HOLEP="-1"; $env:PK_BUDGET="1000000"
 & $b find 7 5 114 1 3600 $o > dtd_find_n7_k5_M114_s1.log
@@ -77,5 +77,5 @@ Remove-Item Env:PK_HALL, Env:PK_HOLEP, Env:PK_BUDGET
 # (5,5) at M=78, sliced (64 slices at depth 6; run slices 0..63, sum the solutions= and nodes= fields):
 0..63 | ForEach-Object { & $b count 5 5 78 slice $_ 64 > "dtd_count_n5_k5_M78_slice$_.log" }
 # verify anything found
-python C:\Users\User\mamser\packing\verify\pk_verify.py dts C:\Users\User\mamser\packing\results\dtd_n7_k5.jsonl
+python <packing>\verify\pk_verify.py dts <packing>\results\dtd_n7_k5.jsonl
 ```
