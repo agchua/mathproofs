@@ -6,8 +6,8 @@
 # Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
-# Number of problems: 468
-# Updated 2026-11-29 04:33 UTC
+# Number of problems: 475
+# Updated 2026-11-29 04:43 UTC
 oeis-a003067 statement submitted
 oeis-a004735 proof submitted
 oeis-a005555 proof submitted
@@ -168,15 +168,18 @@ oeis-a173524 proof submitted
 oeis-a173526 proof submitted
 oeis-a173528 proof submitted
 oeis-a173643 proof submitted
+oeis-a174490 in progress
 oeis-a175368 proof submitted
 oeis-a175625 proof submitted
 oeis-a180291 proof submitted
+oeis-a181192 in progress
 oeis-a181666 proof submitted
 oeis-a182025 proof submitted
 oeis-a182088 proof submitted
 oeis-a182755 proof submitted
 oeis-a184634 proof submitted
 oeis-a185943 proof submitted
+oeis-a188288 in progress
 oeis-a188644 proof submitted
 oeis-a188648 proof submitted
 oeis-a189045 proof submitted
@@ -350,6 +353,7 @@ oeis-a289112 in progress
 oeis-a289128 proof submitted
 oeis-a289239 statement submitted
 oeis-a289242 statement submitted
+oeis-a289631 in progress
 oeis-a289683 proof submitted
 oeis-a289761 proof submitted
 oeis-a291271 proof submitted
@@ -386,6 +390,7 @@ oeis-a308187 proof submitted
 oeis-a308222 proof submitted
 oeis-a308707 proof submitted
 oeis-a309353 proof submitted
+oeis-a320632 in progress
 oeis-a321002 in progress
 oeis-a321003 proof submitted
 oeis-a322327 in progress
@@ -401,6 +406,7 @@ oeis-a338169 proof submitted
 oeis-a338198 in progress
 oeis-a340615 in progress
 oeis-a340862 proof submitted
+oeis-a341743 in progress
 oeis-a342909 proof submitted
 oeis-a345938 proof submitted
 oeis-a347684 proof submitted
@@ -417,6 +423,7 @@ oeis-a359506 proof submitted
 oeis-a359507 proof submitted
 oeis-a359508 proof submitted
 oeis-a360068 proof submitted
+oeis-a362334 in progress
 oeis-a364086 proof submitted
 oeis-a365965 proof submitted
 oeis-a366063 proof submitted
