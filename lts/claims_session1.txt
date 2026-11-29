@@ -6,8 +6,8 @@
 # Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
-# Number of problems: 475
-# Updated 2026-11-29 04:43 UTC
+# Number of problems: 479
+# Updated 2026-11-29 04:53 UTC
 oeis-a003067 statement submitted
 oeis-a004735 proof submitted
 oeis-a005555 proof submitted
@@ -172,7 +172,6 @@ oeis-a174490 in progress
 oeis-a175368 proof submitted
 oeis-a175625 proof submitted
 oeis-a180291 proof submitted
-oeis-a181192 in progress
 oeis-a181666 proof submitted
 oeis-a182025 proof submitted
 oeis-a182088 proof submitted
@@ -275,6 +274,7 @@ oeis-a253779 proof submitted
 oeis-a255162 proof submitted
 oeis-a255163 proof submitted
 oeis-a255437 proof submitted
+oeis-a256037 in progress
 oeis-a256625 in progress
 oeis-a258073 in progress
 oeis-a258170 proof submitted
@@ -315,6 +315,7 @@ oeis-a274000 proof submitted
 oeis-a274002 proof submitted
 oeis-a274039 proof submitted
 oeis-a274719 proof submitted
+oeis-a276091 in progress
 oeis-a277030 in progress
 oeis-a278613 proof submitted
 oeis-a278614 proof submitted
@@ -375,6 +376,7 @@ oeis-a298108 in progress
 oeis-a298111 in progress
 oeis-a298112 proof submitted
 oeis-a298113 proof submitted
+oeis-a299322 in progress
 oeis-a302333 proof submitted
 oeis-a302689 proof submitted
 oeis-a305499 proof submitted
@@ -413,6 +415,7 @@ oeis-a347684 proof submitted
 oeis-a348618 in progress
 oeis-a350532 proof submitted
 oeis-a350878 proof submitted
+oeis-a354062 in progress
 oeis-a354672 proof submitted
 oeis-a356360 proof submitted
 oeis-a357127 proof submitted
@@ -438,6 +441,7 @@ oeis-a374365 proof submitted
 oeis-a374891 proof submitted
 oeis-a375231 in progress
 oeis-a375852 proof submitted
+oeis-a376225 in progress
 oeis-a376357 proof submitted
 oeis-a376358 proof submitted
 oeis-a376359 proof submitted
