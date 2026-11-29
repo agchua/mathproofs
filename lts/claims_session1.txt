@@ -6,8 +6,8 @@
 # Problems already stated in Lean by the upstream collection (open problems and known results): sessions 2 and 3,
 #   session 2 the ids starting with a letter up to m, session 3 the rest; session 1 does not touch them.
 # Sessions 2 and 3: write your own lists next to this one as lts/claims_session2.txt and lts/claims_session3.txt.
-# Number of problems: 479
-# Updated 2026-11-29 10:43 UTC
+# Number of problems: 480
+# Updated 2026-11-29 16:13 UTC
 oeis-a003067 statement submitted
 oeis-a004735 proof submitted
 oeis-a005555 proof submitted
@@ -310,6 +310,7 @@ oeis-a269685 proof submitted
 oeis-a269687 proof submitted
 oeis-a269688 proof submitted
 oeis-a269691 in progress
+oeis-a270072 in progress
 oeis-a271217 proof submitted
 oeis-a274000 proof submitted
 oeis-a274002 proof submitted
